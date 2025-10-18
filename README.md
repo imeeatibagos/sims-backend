@@ -53,7 +53,7 @@ A modern web application to manage student records with a beautiful Tailwind CSS
 3. Open your browser and navigate to: `http://localhost:3000`
 4. The CSV data will be automatically imported on first run!
 
-**Important**: Keep the server terminal running while using the application. Press `Ctrl+C` to stop the server.
+
 
 ## 📦 Project Structure
 ```
@@ -69,11 +69,4 @@ sims/
 └── README.md
 ```
 
-## 🎓 Student Data Fields
-- Student ID
-- Full Name
-- Gender (Male/Female)
-- Gmail
-- Program
-- Year Level (1-6)
-- University
+
